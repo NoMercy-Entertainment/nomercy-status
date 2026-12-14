@@ -72,6 +72,15 @@ sites:
     maxResponseTime: 1500
     __dangerous__body_down: "<!DOCTYPE html>"
 
+  # The image host every media server downloads posters and backdrops from.
+  # A known poster: a 522 here means the R2 custom domain lost its binding.
+  - name: Images
+    url: https://image.nomercy.tv/original/4Af70wDv1sN8JztUNnvXgae193O.jpg
+    icon: https://cdn.nomercy.tv/logo.png
+    expectedStatusCodes: [200]
+    maxResponseTime: 2000
+    __dangerous__body_down: "<!DOCTYPE html>"
+
   - name: Docs
     url: https://docs.nomercy.tv
     icon: https://cdn.nomercy.tv/logo.png
