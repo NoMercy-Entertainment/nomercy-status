@@ -5,14 +5,14 @@
     "icon": "https://cdn.nomercy.tv/logo.png",
     "slug": "website",
     "status": "up",
-    "uptime": "99.63%",
+    "uptime": "99.64%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.63%",
+    "uptimeYear": "99.64%",
     "time": 467,
     "timeDay": 444,
-    "timeWeek": 208,
+    "timeWeek": 211,
     "timeMonth": 202,
     "timeYear": 467,
     "dailyMinutesDown": {
@@ -41,7 +41,7 @@
     "uptimeYear": "99.87%",
     "time": 345,
     "timeDay": 91,
-    "timeWeek": 102,
+    "timeWeek": 101,
     "timeMonth": 111,
     "timeYear": 345,
     "dailyMinutesDown": {
@@ -57,19 +57,20 @@
     "url": "https://app.nomercy.tv",
     "icon": "https://cdn.nomercy.tv/logo.png",
     "slug": "app",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 186,
-    "timeDay": 442,
-    "timeWeek": 254,
-    "timeMonth": 223,
-    "timeYear": 186,
+    "time": 185,
+    "timeDay": 288,
+    "timeWeek": 240,
+    "timeMonth": 220,
+    "timeYear": 185,
     "dailyMinutesDown": {
-      "2026-10-24": 7
+      "2026-10-24": 7,
+      "2026-12-23": 0
     }
   },
   {
@@ -85,7 +86,7 @@
     "uptimeYear": "100.00%",
     "time": 156,
     "timeDay": 77,
-    "timeWeek": 86,
+    "timeWeek": 77,
     "timeMonth": 110,
     "timeYear": 156,
     "dailyMinutesDown": {
@@ -105,7 +106,7 @@
     "uptimeYear": "100.00%",
     "time": 163,
     "timeDay": 72,
-    "timeWeek": 73,
+    "timeWeek": 70,
     "timeMonth": 85,
     "timeYear": 163,
     "dailyMinutesDown": {
@@ -125,7 +126,7 @@
     "uptimeYear": "100.00%",
     "time": 174,
     "timeDay": 137,
-    "timeWeek": 153,
+    "timeWeek": 151,
     "timeMonth": 174,
     "timeYear": 174,
     "dailyMinutesDown": {}
@@ -143,7 +144,7 @@
     "uptimeYear": "100.00%",
     "time": 176,
     "timeDay": 88,
-    "timeWeek": 116,
+    "timeWeek": 115,
     "timeMonth": 158,
     "timeYear": 176,
     "dailyMinutesDown": {
@@ -163,7 +164,7 @@
     "uptimeYear": "100.00%",
     "time": 225,
     "timeDay": 218,
-    "timeWeek": 226,
+    "timeWeek": 217,
     "timeMonth": 244,
     "timeYear": 225,
     "dailyMinutesDown": {
